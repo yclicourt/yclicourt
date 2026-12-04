@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="Yoan Carlos Licourt Acosta — Fullstack Developer" width="100%" />
+ya<img src="./banner.svg" alt="Yoan Carlos Licourt Acosta — Fullstack Developer" width="100%" />
 
 
 # 💫 About Me:
@@ -214,8 +214,7 @@ Experienced in designing, automating, and managing modern infrastructure platfor
 
 ### 📊 Observability & Platform Operations
 
-* Monitoring and alerting solutions with Prometheus and Grafana
-* Centralized logging with Loki
+* Monitoring and alerting solutions with opentelemtry and using Distributed tracing with openobserve
 * Building visibility into Kubernetes-based platforms and applications
 
 
