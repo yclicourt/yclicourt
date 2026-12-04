@@ -2,7 +2,16 @@
 
 
 # 💫 About Me:
-Fullstack Developer building web systems for small businesses that work offline: a management SaaS for Cuban mipymes (CajaYa — invoicing, inventory, cash register — live in production), ecommerce platforms, and client websites for real-estate and logistics businesses. React, Next.js, Angular and TypeScript on the frontend; NestJS, Node.js and Django on the backend; PostgreSQL and Supabase for data. My edge: a Senior DevOps & Infrastructure background — everything I build, I also deploy, back up and operate (Kubernetes, GitOps, CI/CD, observability).
+Infrastructure Engineer with 6+ years of experience in
+enterprise infrastructure, virtualization, systems administration,
+and network operations.
+
+Focused on CI/CD automation, Infrastructure as Code,
+containerization, Kubernetes, GitOps, and DevSecOps.
+
+My professional background is rooted in enterprise infrastructure.
+I demonstrate my DevOps skills through independent engineering
+projects and hands-on work in self-managed Kubernetes environments.
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/discord.com/invite/yoadev0105_36222) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/yoancarlos) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@yoadev010557101) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yclicourt@gmail.com) 
@@ -40,8 +49,6 @@ Fullstack Developer building web systems for small businesses that work offline:
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-
 ### 📊 Monitoring
 ![OpenObserve](https://img.shields.io/badge/OpenObserve-FF7139?style=for-the-badge&logo=opentelemetry&logoColor=white)
 
