@@ -1,4 +1,4 @@
-ya<img src="./banner.svg" alt="Yoan Carlos Licourt Acosta — Fullstack Developer" width="100%" />
+<img src="./banner.svg" alt="Yoan Carlos Licourt Acosta — Devops Engineer" width="100%" />
 
 
 # 💫 About Me:
