@@ -1,4 +1,5 @@
-<img src="./banner.svg" alt="Yoan Carlos Licourt Acosta — Devops Engineer" width="100%" />
+<img src="![Uploading Yoan Carlos_ DevOps en la Nube.webp…]()
+" alt="Yoan Carlos Licourt Acosta — Devops Engineer" width="100%" />
 
 
 # 💫 About Me:
